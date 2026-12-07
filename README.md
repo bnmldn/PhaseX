@@ -1,6 +1,11 @@
 # PhaseX
 
-**Your training. Your pace.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/phasex-wordmark-dark.svg">
+  <img alt="PhaseX" src="assets/phasex-wordmark-light.svg" width="420">
+</picture>
+
+**Your workout. Your pace.**
 
 PhaseX is an interval training app designed for iPhone, with an Apple Watch companion. Build timed routines for HIIT, circuits, cardio, mobility and stretching, then focus on your workout instead of the clock.
 
@@ -22,4 +27,4 @@ PhaseX is currently in development. A public TestFlight invitation will be publi
 
 This repository hosts the public PhaseX website and product information. The iPhone and Apple Watch application source code is not distributed here.
 
-[Website source](index.html)
+[Official PhaseX website](https://bnmldn.github.io/PhaseX/)
