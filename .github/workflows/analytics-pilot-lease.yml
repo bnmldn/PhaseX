@@ -1,0 +1,50 @@
+name: PhaseX analytics pilot lease
+on:
+  schedule:
+    - cron: '17,37,57 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: phasex-analytics-pilot-lease
+  cancel-in-progress: false
+jobs:
+  renew:
+    if: github.repository_id == '1487640375' && github.repository_owner_id == '20892298' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.actor_id == '20892298' && github.triggering_actor == github.actor))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+      - name: Renew only an explicitly approved pilot
+        run: |
+          python3 - <<'PY'
+          import json, time
+          from pathlib import Path
+          now = int(time.time())
+          lease = dict(policy=2, project="388693", issued=0, expires=0, allow=False)
+          try:
+              control = json.loads(Path("analytics-pilot.json").read_text())
+              end = control.get("pilot_end")
+              if (control.get("allow") is True and type(end) is int
+                  and now < end <= now + 30 * 86400):
+                  lease.update(issued=now, expires=min(now + 3600, end), allow=True)
+          except (OSError, ValueError, TypeError, AttributeError):
+              pass
+          Path("analytics-lease.json").write_text(
+              json.dumps(lease, separators=(",", ":")) + "\n"
+          )
+          PY
+          git add -- analytics-lease.json
+          if git diff --cached --quiet; then
+            echo "No change to lease."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh PhaseX analytics permission"
+          # Never force-push: a concurrent stop or control edit wins.
+          git push origin HEAD:main
