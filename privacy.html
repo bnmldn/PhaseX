@@ -8,6 +8,7 @@
 <title>Privacy notice — PhaseX</title>
 <style>
 :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#101827;color:#f5f9ff;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header,footer{max-width:850px;margin:auto;padding:24px}header{border-bottom:1px solid #30445c}header img{width:170px;max-width:100%}a{color:#b9e4ff}a:focus-visible{outline:3px solid #2196f3;outline-offset:4px}h1{font-size:clamp(32px,6vw,54px);line-height:1.1}h2{font-size:24px;line-height:1.3;margin-top:32px}p,li{color:#d3e0ee}small{color:#b7c8db}footer{border-top:1px solid #30445c}
+.privacy-promise{border-left:4px solid #2196f3;padding:20px 24px;margin:28px 0;background:#172438;border-radius:0 12px 12px 0}.privacy-promise h2{margin:0 0 12px;color:#b9e4ff}.privacy-promise p:last-child{margin-bottom:0}.privacy-promise strong{color:#f5f9ff}
 </style>
 </head>
 <body>
@@ -15,7 +16,17 @@
 <main>
 <h1>Your workout. Your pace. Your privacy.</h1>
 <p><small>Privacy notice · Updated 10 December 2026</small></p>
-<p>PhaseX is built to help you train, not to track you. Your privacy matters, and we believe you should decide what you share. Here’s how we handle your information across the app and website.</p>
+<p>PhaseX is built to help you train, not to track you. Your privacy matters, and you decide what you share.</p>
+<div class="privacy-promise" aria-labelledby="privacy-promise-title">
+<h2 id="privacy-promise-title">We measure the app, not you.</h2>
+<p><strong>No personal details, health information or workout records are sent by PhaseX to product analytics.</strong> If you opt in, we share limited statistics about how the app works, not who you are or how you train.</p>
+<ul>
+<li>No names, email addresses or account details.</li>
+<li>No heart rate, calories, Apple Health data or workout history.</li>
+<li>No persistent analytics identifiers, advertising identifiers or precise location.</li>
+</ul>
+<p>Analytics is entirely optional. Your workout stays yours.</p>
+</div>
 
 <h2>Your workouts belong to you</h2>
 <p>PhaseX uses your workouts, preferences and history to make the app work. Apple Health integration is optional and follows your device permissions. Your workout records and health information are never sent to our product analytics or used for advertising. Apple services have their own privacy settings and policies.</p>
@@ -28,10 +39,10 @@
 <li><strong>Detailed Usage:</strong> broad usage and return patterns, feature discovery and availability, excluding sensitive workout activity.</li>
 </ul>
 <p>Analytics starts off. Sharing is based on your consent, including consent to associated optional on-device storage. You can change your choices anytime in <strong>Settings → Data &amp; Privacy → Privacy &amp; Analytics</strong>. Your choices never affect access to PhaseX features.</p>
-<p>These summaries use fresh random identifiers, rather than a persistent user or installation ID. We do not send names, emails, advertising identifiers, precise location, workout data or support messages to analytics. We do not use session replay, advertising or cross-app tracking.</p>
+<p>Each analytics summary uses fresh random identifiers rather than a persistent user or installation ID. Support messages are kept separate. We do not use session replay, advertising or cross-app tracking.</p>
 
 <h2>Where information goes</h2>
-<p>Optional analytics uses <a href="https://posthog.com/privacy">PostHog Cloud EU</a>. IP storage with events, location enrichment and person-profile creation are disabled. Network requests still expose IP addresses and submission times to the service. GitHub also receives network information when PhaseX checks whether analytics collection is permitted; this check contains no analytics payload or installation identifier. The website is hosted by GitHub Pages without PhaseX advertising or analytics scripts. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
+<p>Optional analytics uses <a href="https://posthog.com/privacy">PostHog Cloud EU</a>. IP storage with events, location enrichment and person-profile creation are disabled. PhaseX does not include your IP address in its analytics payload. Like any internet service, PostHog necessarily receives network information such as IP addresses and submission times when handling requests. GitHub also receives network information when PhaseX checks whether analytics collection is permitted; this check contains no analytics payload or installation identifier. The website is hosted by GitHub Pages without PhaseX advertising or analytics scripts. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
 <p>Analytics events are hosted in the EU, but providers may process information internationally, including in the US. Our PostHog agreement includes contractual safeguards for international transfers. See its <a href="https://posthog.com/subprocessors">subprocessors</a> and <a href="https://posthog.com/docs/privacy/data-storage">data storage information</a>.</p>
 
 <h2>Feedback and local diagnostics</h2>
