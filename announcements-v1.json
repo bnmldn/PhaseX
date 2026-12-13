@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "revision": 2,
-  "issuedAt": 1797172223,
+  "revision": 3,
+  "issuedAt": 1797173859,
   "expiresAt": 1800748800,
   "campaigns": [
     {
       "id": "public-beta-welcome-2026",
-      "enabled": true,
+      "enabled": false,
       "type": "information",
       "title": "Welcome to the PhaseX Public Beta!",
       "message": "Thank you for being one of our first beta testers!\n\nUse PhaseX during your everyday workouts, explore its features and try PhaseX Pro at no cost during TestFlight testing.\n\nYour feedback will help shape the future of PhaseX. If you encounter any issues or have suggestions, please visit Settings → Support & Feedback.\n\nYour workout. Your pace.",
