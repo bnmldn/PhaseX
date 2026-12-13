@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 3,
-  "issuedAt": 1797173859,
+  "revision": 4,
+  "issuedAt": 1797174251,
   "expiresAt": 1800748800,
   "campaigns": [
     {
@@ -14,6 +14,21 @@
       "distribution": "testFlight",
       "storefronts": [],
       "startsAt": 1797172223,
+      "expiresAt": 1800748800,
+      "frequency": "once",
+      "priority": 50,
+      "action": "dismiss"
+    },
+    {
+      "id": "public-beta-subscription-guide-2026",
+      "enabled": true,
+      "type": "information",
+      "title": "Welcome to PhaseX — Testing Pro",
+      "message": "Thank you for being part of the PhaseX Public Beta!\n\nYou can explore all PhaseX Pro features at no cost during TestFlight testing.\n\nApple accelerates subscription renewals during beta testing. Both monthly and annual test subscriptions renew every 24 hours and normally expire after seven days.\n\nIf your Pro access expires, simply subscribe again through PhaseX to continue testing. You will not be charged.\n\nPlease report any issues or suggestions through Settings → Support & Feedback.\n\nYour workout. Your pace.",
+      "audience": "everyone",
+      "distribution": "testFlight",
+      "storefronts": [],
+      "startsAt": 1797174251,
       "expiresAt": 1800748800,
       "frequency": "once",
       "priority": 50,
