@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 6,
-  "issuedAt": 1797540484,
+  "revision": 7,
+  "issuedAt": 1797891461,
   "expiresAt": 1800748800,
   "campaigns": [
     {
@@ -51,7 +51,7 @@
     },
     {
       "id": "ios17-settings-known-issue-2026-12-17-revised",
-      "enabled": true,
+      "enabled": false,
       "type": "information",
       "title": "Known issue on iOS 17",
       "message": "Hi everyone,\n\nWe’re aware of an issue affecting PhaseX on devices running iOS 17, where navigating away from the Settings tab can cause the app to freeze or crash.\n\nWe’re actively investigating the issue and working on a fix. In the meantime, we recommend that users running iOS 17 avoid accessing the Settings tab where possible.\n\nIf you experience this issue or any similar freezes or crashes, regardless of which iOS version you’re running, please reach out to us through TestFlight feedback and submit any available crash reports. Your feedback will help us investigate and resolve these issues.\n\nWe apologise for the inconvenience and appreciate your patience, feedback and continued support in testing PhaseX.\n\nPhaseX Team",
@@ -60,6 +60,21 @@
       "storefronts": [],
       "startsAt": 1797540484,
       "expiresAt": 1798145284,
+      "frequency": "once",
+      "priority": 100,
+      "action": "dismiss"
+    },
+    {
+      "id": "build-22-3-stability-update-2026-12-21",
+      "enabled": true,
+      "type": "information",
+      "title": "PhaseX 22.3 – Stability Update",
+      "message": "Hi everyone,\n\nPhaseX 22.3 includes an important stability fix addressing an issue that could cause the app to freeze or crash when navigating away from the Settings tab, particularly on devices running iOS 17.\n\nThe fix has passed our internal testing, and we encourage all testers to update to the latest version through TestFlight.\n\nIf you continue to experience this issue or encounter any other freezes or crashes, regardless of your iOS version, please reach out to us through TestFlight feedback and submit any available crash reports.\n\nThank you for your patience, valuable feedback and continued support in helping us improve PhaseX.\n\nPhaseX Team",
+      "audience": "everyone",
+      "distribution": "testFlight",
+      "storefronts": [],
+      "startsAt": 1797891461,
+      "expiresAt": 1798496261,
       "frequency": "once",
       "priority": 100,
       "action": "dismiss"
