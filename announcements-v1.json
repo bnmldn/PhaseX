@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "revision": 7,
-  "issuedAt": 1797891461,
-  "expiresAt": 1800748800,
+  "revision": 8,
+  "issuedAt": 1797891653,
+  "expiresAt": 1801779653,
   "campaigns": [
     {
       "id": "public-beta-welcome-2026",
@@ -29,7 +29,7 @@
       "distribution": "testFlight",
       "storefronts": [],
       "startsAt": 1797174251,
-      "expiresAt": 1800748800,
+      "expiresAt": 4102444800,
       "frequency": "once",
       "priority": 50,
       "action": "dismiss"
