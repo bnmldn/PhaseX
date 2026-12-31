@@ -7,7 +7,7 @@
 
 **Your workout. Your pace.**
 
-PhaseX is an interval training app designed for iPhone, with an Apple Watch companion. Build timed routines for HIIT, circuits, cardio, mobility and stretching, then focus on your workout instead of the clock.
+PhaseX is an interval training app for iPhone with iOS 17.0 or later and an optional Apple Watch companion. Build timed routines for HIIT, circuits, cardio, mobility and stretching, then focus on your workout instead of the clock.
 
 ## Features
 
@@ -21,7 +21,7 @@ Feature availability may vary by subscription and beta version.
 
 ## Join the beta
 
-PhaseX is currently in development. A public TestFlight invitation will be published here when wider testing opens.
+The PhaseX public beta is open, and testing is free. [Join the TestFlight beta](https://testflight.apple.com/join/1n9kXZhE), then try PhaseX in your workouts. Share any issues or suggestions in the app under Settings → Support & Feedback.
 
 ## About this repository
 
